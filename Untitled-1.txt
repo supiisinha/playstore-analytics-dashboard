@@ -1,0 +1,2 @@
+print("Hello, internship!")
+Print("My first python program")
